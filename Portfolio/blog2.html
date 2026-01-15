@@ -1,21 +1,205 @@
+<!-- =========================
+BLOG 2 PAGE (blog-2.html)
+SEO Basics for Small Businesses: The 80/20 Checklist
+Copy + paste as blog-2.html (same folder as index.html + style.css)
+========================= -->
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>SEO Tips</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEO Basics for Small Businesses: My 80/20 Checklist | Hezekiah</title>
 
-<section class="container">
-<h1>SEO Tips for Small Businesses</h1>
-<p>SEO helps your business appear on Google...</p>
-<ul>
-<li>Keyword research</li>
-<li>Fast website</li>
-<li>Good content</li>
-</ul>
-<a href="index.html">← Back</a>
-</section>
+  <!-- SEO -->
+  <meta name="description" content="My practical 80/20 SEO checklist for small businesses: what to fix first, how I approach pages, keywords, content, and simple tracking—no confusing jargon." />
+  <meta name="keywords" content="SEO specialist, SEO checklist, small business SEO, on-page SEO, technical SEO basics, Nigeria, remote SEO, marketing" />
+  <meta name="author" content="Hezekiah" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="SEO Basics for Small Businesses: My 80/20 Checklist" />
+  <meta property="og:description" content="A practical SEO checklist that focuses on what actually moves the needle for small businesses—titles, pages, content, links, and tracking." />
+  <meta property="og:type" content="article" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="dark">
+
+  <button id="toggle" aria-label="Toggle theme">🌙</button>
+
+  <!-- Optional background blobs (matches your site) -->
+  <div class="bg-wrapper">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+  </div>
+
+  <main class="container blog-page">
+
+    <div class="blog-nav">
+      <a class="case-back" href="index.html#blog">← Back to Blog</a>
+    </div>
+
+    <header class="blog-hero">
+      <span class="blog-kicker">SEO • Website Growth</span>
+      <h1>SEO Basics for Small Businesses: My <span class="accent">80/20</span> Checklist</h1>
+      <p class="blog-subtitle">
+        When people say “SEO is hard”, it’s usually because they’re trying to do everything at once.
+        This is the simple checklist I use to get quick wins first—especially for small businesses.
+      </p>
+
+      <div class="blog-meta">
+        <span>By Hezekiah</span>
+        <span>•</span>
+        <span>5 min read</span>
+        <span>•</span>
+        <span>Updated <span id="updatedDate"></span></span>
+      </div>
+    </header>
+
+    <article class="blog-article">
+
+      <p>
+        I like SEO when it’s practical. Not the “100 tools, 50 plugins” type.
+        The goal is simple: when someone searches for what you sell, your page should show up and make them take action.
+      </p>
+
+      <h2>Step 1: Fix the Page Titles (Most People Skip This)</h2>
+      <p>
+        Your title is the first thing Google + users see. Don’t waste it.
+      </p>
+      <ul>
+        <li><strong>Bad:</strong> Home | Welcome</li>
+        <li><strong>Better:</strong> Cake Parfait in Osogbo | Pearl’s Edible Treats</li>
+      </ul>
+      <div class="blog-callout">
+        <strong>Rule:</strong> Each page should have ONE clear keyword + location/benefit if relevant.
+      </div>
+
+      <h2>Step 2: One Page = One Purpose</h2>
+      <p>
+        Small business sites usually have one “general” page trying to do everything. I split it:
+      </p>
+      <ul>
+        <li>Home (overview + trust)</li>
+        <li>Products/Services (what you sell, pricing range, what’s included)</li>
+        <li>Location/Delivery (areas covered, delivery days, pickup info)</li>
+        <li>Contact/Order (WhatsApp, form, direct CTA)</li>
+      </ul>
+
+      <h2>Step 3: Rewrite Headings Like a Customer (Not Like a Company)</h2>
+      <p>
+        Your headings should sound like what people search.
+      </p>
+      <ul>
+        <li><strong>Instead of:</strong> “Our Services”</li>
+        <li><strong>Use:</strong> “Parfait Delivery in Osogbo (Same Day Options)”</li>
+      </ul>
+
+      <h2>Step 4: Add a Simple FAQ (This Helps Rankings Fast)</h2>
+      <p>
+        A small FAQ section can add search keywords naturally and reduce customer confusion.
+      </p>
+      <ul>
+        <li>How do I order?</li>
+        <li>Do you deliver?</li>
+        <li>How long does delivery take?</li>
+        <li>What areas do you cover?</li>
+        <li>What’s your price range?</li>
+      </ul>
+
+      <h2>Step 5: Your Images Need Names (Not IMG_2389.jpg)</h2>
+      <p>
+        Rename your images and add alt text—Google reads that.
+      </p>
+      <ul>
+        <li><strong>Filename:</strong> cake-parfait-osogbo.jpg</li>
+        <li><strong>Alt text:</strong> “Cake parfait in Osogbo by Pearl’s Edible Treats”</li>
+      </ul>
+
+      <h2>Step 6: Speed (Don’t Ignore This)</h2>
+      <p>
+        If your site loads slow, people leave. I usually:
+      </p>
+      <ul>
+        <li>Compress images before uploading</li>
+        <li>Use WebP format when possible</li>
+        <li>Avoid heavy sliders and unnecessary plugins</li>
+      </ul>
+
+      <h2>Step 7: Internal Links (Easy Win)</h2>
+      <p>
+        Every page should link to another important page. Example:
+      </p>
+      <ul>
+        <li>Home → Products → Order/Contact</li>
+        <li>Blog → Service page</li>
+        <li>FAQ → Contact</li>
+      </ul>
+      <div class="blog-callout">
+        <strong>Why it matters:</strong> It helps Google understand your site and keeps people moving toward action.
+      </div>
+
+      <h2>Step 8: Track Something (Even If It’s Basic)</h2>
+      <p>
+        You don’t need to be a data scientist. Start with:
+      </p>
+      <ul>
+        <li>Which pages get traffic?</li>
+        <li>Which keywords bring visitors?</li>
+        <li>How many clicks to WhatsApp/contact?</li>
+      </ul>
+
+      <h2>My Quick 80/20 Checklist</h2>
+      <ul>
+        <li>✅ Proper titles (keyword + benefit/location)</li>
+        <li>✅ Clear headings (customer language)</li>
+        <li>✅ One page = one goal</li>
+        <li>✅ FAQ section</li>
+        <li>✅ Image names + alt text</li>
+        <li>✅ Fast loading (compressed images)</li>
+        <li>✅ Internal links</li>
+        <li>✅ Basic tracking</li>
+      </ul>
+
+      <hr class="blog-divider" />
+
+      <div class="blog-end">
+        <h3>Want me to audit your site?</h3>
+        <p>
+          If you want a simple SEO audit + a clean action plan (what to fix first),
+          I’m open to remote roles and freelance work.
+        </p>
+        <div class="blog-actions">
+          <a class="btn primary" href="index.html#contact">Contact Me</a>
+          <a class="btn ghost" href="index.html#projects">View Case Studies</a>
+        </div>
+      </div>
+
+    </article>
+
+    <footer class="blog-footer-mini">
+      <p>© <span id="year"></span> Hezekiah • Built for growth and clarity.</p>
+    </footer>
+
+  </main>
+
+  <script>
+    // Footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Updated date
+    const d = new Date();
+    const month = d.toLocaleString("en-US", { month: "short" });
+    document.getElementById("updatedDate").textContent = `${month} ${d.getFullYear()}`;
+
+    // Theme toggle
+    const toggle = document.getElementById("toggle");
+    toggle.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+      toggle.textContent = document.body.classList.contains("dark") ? "🌙" : "☀️";
+    });
+  </script>
 
 </body>
 </html>

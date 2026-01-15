@@ -55,3 +55,56 @@ document.addEventListener("mousemove", e=>{
     b.style.transform = `translate(${x*i}px, ${y*i}px)`;
   });
 });
+
+
+// Before/After slider initialization
+document.querySelectorAll(".ba").forEach((wrap) => {
+  const beforeUrl = wrap.getAttribute("data-before");
+  const afterUrl = wrap.getAttribute("data-after");
+
+  const beforeLayer = wrap.querySelector(".ba-before");
+  const afterLayer = wrap.querySelector(".ba-after");
+  const range = wrap.querySelector(".ba-range");
+  const handle = wrap.querySelector(".ba-handle");
+
+  // Set image backgrounds
+  afterLayer.style.backgroundImage = `url('${afterUrl}')`;
+  beforeLayer.style.backgroundImage = `url('${beforeUrl}')`;
+
+  const update = (value) => {
+    beforeLayer.style.width = `${value}%`;
+    handle.style.left = `${value}%`;
+  };
+
+  update(range.value);
+
+  range.addEventListener("input", (e) => update(e.target.value));
+});
+
+
+(function(){
+  const slider = document.getElementById("ba-slider");
+  if(!slider) return;
+
+  const beforeUrl = slider.dataset.before;
+  const afterUrl  = slider.dataset.after;
+
+  const afterLayer = slider.querySelector(".ba-after");
+  const beforeWrap = slider.querySelector(".ba-before");
+  const beforeImg  = slider.querySelector(".ba-before-img");
+  const range      = document.getElementById("ba-range");
+  const handle     = slider.querySelector(".ba-handle");
+
+  // Inject images
+  afterLayer.style.backgroundImage = `url('${afterUrl}')`;
+  beforeImg.style.backgroundImage  = `url('${beforeUrl}')`;
+
+  const update = (val) => {
+    beforeWrap.style.width = val + "%";
+    handle.style.left = val + "%";
+  };
+
+  update(range.value);
+
+  range.addEventListener("input", (e)=> update(e.target.value));
+})();
